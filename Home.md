@@ -65,14 +65,3 @@ PLACE 0,0,NORTH
 LEFT
 REPORT
 Output: 0,0,WEST
-
-
-## Deliverables
-
-Github repo containing the code to the solution in Typescript (node.js/react)
-Instructions on how to run the project
-All relevant tests
-
-This can be a CLI app, extra mile CRA app :)
-
-
